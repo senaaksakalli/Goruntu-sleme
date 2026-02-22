@@ -1,0 +1,1 @@
+# Goruntu-sleme
